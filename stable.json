@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "20.4",
+  "version": "20.5",
   "status": "available",
-  "package": "packages/20.4.json",
-  "signature": "packages/20.4.sig.b64"
+  "package": "packages/20.5.json",
+  "signature": "packages/20.5.sig.b64"
 }
